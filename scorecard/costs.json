@@ -1,0 +1,8 @@
+{
+  "basePerCase": 0.04,
+  "extraPerCheckedCase": 0.02,
+  "perReview": 1.00,
+  "remediationPerMiss": 0,
+  "directCredits": 0,
+  "checkedCredits": 0
+}

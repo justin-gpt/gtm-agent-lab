@@ -1,0 +1,16 @@
+{
+  "name": "gtm-agent-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline lead routing replay, governance scorecard and deployment templates",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "demo": "node run.mjs",
+    "test": "node --test",
+    "intake": "node run.mjs --intake",
+    "score": "node scorecard/score.mjs"
+  }
+}
