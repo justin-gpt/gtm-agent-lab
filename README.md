@@ -9,6 +9,7 @@ This lab replays the same proposed actions through a direct executor and a check
 | [01 · Permission-aware GTM agent harness](harness/README.md) | A local simulated CRM, a SQLite approval journal, 40 synthetic inbound leads and seven execution paths |
 | [02 · Agent Governance and Recoverability Scorecard](scorecard/README.md) | A trace grader, fault drills, a cost model and a [blank assessment](scorecard/assessment.md) |
 | [03 · Justin GPT Agent Deployment Methodology](methodology/README.md) | A [workshop](methodology/workshop.md), a [release record](methodology/release-record.md) and a [worked decision](methodology/example.md) |
+| [04 · Context Engineering](context-engineering/README.md) | Connect approved business rules to live CRM inputs. Get the [standalone context engineering template](https://github.com/justin-gpt/context-engineering-template) for one company or multiple client workspaces. |
 
 ## Run the example
 
