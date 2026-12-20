@@ -10,6 +10,7 @@ This lab replays the same proposed actions through a direct executor and a check
 | [02 · Agent Governance and Recoverability Scorecard](scorecard/README.md) | A trace grader, fault drills, a cost model and a [blank assessment](scorecard/assessment.md) |
 | [03 · Justin GPT Agent Deployment Methodology](methodology/README.md) | A [workshop](methodology/workshop.md), a [release record](methodology/release-record.md) and a [worked decision](methodology/example.md) |
 | [04 · Context Engineering](context-engineering/README.md) | Connect approved business rules to live CRM inputs. Get the [standalone context engineering template](https://github.com/justin-gpt/context-engineering-template) for one company or multiple client workspaces. |
+| [05 · Google Cloud Agent Skills](skills/README.md) | Five skills that give a coding assistant current instructions for building, grounding, deploying and operating agents on Google Cloud |
 
 ## Run the example
 
